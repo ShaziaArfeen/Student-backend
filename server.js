@@ -39,8 +39,8 @@ app.use((req, res, next) => {
   next();
 });
 
-app.use('/api/events', eventRoutes);
-app.use('/api/notifications', notificationRoutes);
+// app.use('/api/events', eventRoutes);
+// app.use('/api/notifications', notificationRoutes);
 
 // const PORT = process.env.PORT || 5000;
 
